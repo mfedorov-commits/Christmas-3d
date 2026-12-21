@@ -166,39 +166,8 @@ html.gate #gt,html.gate #bk,html.gate #ld,html.gate #n,html.gate #dm,html.gate #
 #wr:has(.wr-recap.on) .wr-skip{background:rgb(14 15 16/.78)}
 #wr:has(.wr-recap.on) .wr-skip:hover{background:#26272b}
 .wr-recap .in,.wr-wishes .in{width:100%;max-width:1280px}.wr-recap::before{display:none}
-.wr-recap-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px 24px;margin-bottom:clamp(12px,2.1vh,22px)}
-.wr-recap .wr-h{margin:0;color:#fff0c1;font-size:clamp(42px,6.2vw,91px);font-weight:600;letter-spacing:-.07em}
-.wr-recap-head p{margin:0;color:#fff;font-size:clamp(15px,1.5vw,20px);line-height:1.2}
-.wr-recap-grid{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(8px,1.4vw,18px)}
-.wr-portfolio,.wr-reach{box-sizing:border-box;min-width:0;border:1px solid rgb(255 255 255/.16);border-radius:18px}
-.wr-portfolio{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(17px,2.15vw,32px);background:#15161a}
-.wr-revenue{display:grid;justify-items:start;gap:7px;margin:0 0 clamp(17px,2.8vh,30px)}
-.wr-revenue h3{margin:0;color:#fff0c1;font-size:clamp(52px,8.35vw,126px);font-weight:600;line-height:.91;letter-spacing:-.09em}
-.wr-revenue p{margin:0;color:#fff;font-size:clamp(15px,1.7vw,23px);line-height:1.16;letter-spacing:-.025em}
-.wr-revenue .wr-joke{font-size:clamp(12px,1.15vw,16px);color:rgb(255 255 255/.6)}
-.wr-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none;border-top:1px solid rgb(255 255 255/.18)}
-.wr-kpis li{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0;padding:clamp(12px,1.3vw,20px) clamp(8px,1.15vw,16px) 0}.wr-kpis li+li{border-left:1px solid rgb(255 255 255/.18)}
-.wr-kpis b,.wr-map-counts b{font-size:clamp(24px,3.55vw,53px);font-weight:600;line-height:.95;letter-spacing:-.075em;white-space:nowrap;font-variant-numeric:tabular-nums}
-.wr-kpis b{color:#e3fc80}
 
 
-.wr-kpis span,.wr-map-counts span,.wr-market-list dd{font-size:clamp(12px,1.14vw,15px);line-height:1.2;letter-spacing:-.02em}
-.wr-kpis .wr-joke{font-size:clamp(12px,1vw,13px);color:rgb(255 255 255/.6);line-height:1.16}
-.wr-reach{padding:clamp(14px,1.65vw,24px);background:#15161a}
-.wr-map-counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px}
-.wr-map-counts p{display:flex;align-items:baseline;gap:7px 10px;margin:0}
-.wr-map-counts b{font-size:clamp(26px,3.18vw,48px)}
-.wr-map-counts span{color:rgb(255 255 255/.85);max-width:17ch}
-.wr-map{display:block;width:100%;height:auto;max-height:clamp(115px,26vh,250px);object-fit:contain;margin:3px 0}
-.wr-map-caption{margin:0 0 4px;color:rgb(255 255 255/.65);font:400 12px/1.2 "ECORN Mono","JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:0}
-.wr-market-list{display:grid;gap:0;margin:0}
-.wr-market-list div{display:grid;grid-template-columns:clamp(76px,8vw,114px) minmax(0,1fr);align-items:baseline;gap:8px;padding:7px 0;border-top:1px solid rgb(255 255 255/.14)}
-.wr-market-list div:last-child{padding-bottom:0}
-.wr-market-list dt{display:flex;align-items:center;gap:6px;font-size:clamp(12px,1.14vw,15px);font-weight:600;letter-spacing:-.02em}
-.wr-market-list dt::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--market)}
-.wr-market-list dd{margin:0;color:rgb(255 255 255/.88)}
-.wr-recap-foot{margin:clamp(8px,1.4vh,15px) 0 0;color:rgb(255 255 255/.85);font-size:clamp(12px,1.2vw,16px);line-height:1.23;letter-spacing:-.02em}
-.wr-recap-foot b{color:#e3fc80}
 .wr-wishes{background:radial-gradient(ellipse at 76% 32%,#fff0d3,transparent 48%),linear-gradient(125deg,#fff1dd,#f5c2d3)}
 .wr-wishes::before{opacity:.83}
 #wr:has(.wr-wishes.on) .wr-skip{background:#fff2e4}
@@ -221,65 +190,21 @@ html.gate #gt,html.gate #bk,html.gate #ld,html.gate #n,html.gate #dm,html.gate #
   .wr-s.wr-recap,.wr-s.wr-wishes{padding-block:76px 15px}
   .wr-recap .in,.wr-wishes .in{max-width:500px}
   .wr-lights{right:62px;transform:scale(.75);transform-origin:top right}
-  .wr-recap-head{display:block;margin-bottom:10px}
-  .wr-recap .wr-h{font-size:clamp(36px,11vw,56px);margin-bottom:4px}
-  .wr-recap-head p{font-size:14px}
-  .wr-recap-grid,.wr-wish-list{grid-template-columns:minmax(0,1fr);gap:7px}
-  .wr-portfolio,.wr-reach{padding:12px;border-radius:12px}
-  .wr-revenue{gap:4px;margin-bottom:10px}
-  .wr-revenue h3{font-size:clamp(50px,15vw,72px)}
-  .wr-kpis li{gap:4px;padding:8px 7px}
-  .wr-kpis b{font-size:clamp(22px,6.45vw,32px)}
-  .wr-map-counts p{column-gap:5px}
-  .wr-map{max-height:clamp(90px,18vh,150px)}
-  .wr-market-list div{grid-template-columns:70px minmax(0,1fr);padding-block:4px}
-  .wr-market-list div:last-child{padding-bottom:0}
-  .wr-recap-foot{margin-top:7px}
+  .wr-wish-list{grid-template-columns:minmax(0,1fr);gap:7px}
   .wr-wish-hero{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:5px;margin-bottom:14px}
   .wr-wishes .wr-h{font-size:clamp(31px,9.7vw,49px)}
   .wr-wish-tree{height:clamp(122px,29vh,216px);object-position:center}
 }
 @media (max-width:740px) and (max-height:690px){
-  .wr-recap .wr-joke{display:none}
-  .wr-portfolio,.wr-reach{padding:9px}
-  .wr-recap-head{margin-bottom:7px}
-  .wr-revenue{margin-bottom:8px}
-  .wr-market-list div{gap:5px}
 }
 @media (max-width:499px) and (max-height:620px){
   .wr-s.wr-recap{padding:70px 14px 9px}
-  .wr-recap .wr-h{font-size:clamp(30px,10vw,38px)}
-  .wr-recap-head p{font-size:12px}
-  .wr-revenue h3{font-size:clamp(42px,14vw,56px)}
-  .wr-revenue p{font-size:13px}
-  .wr-kpis li{padding:6px;gap:3px}
-  .wr-kpis span,.wr-map-counts span,.wr-market-list dt,.wr-market-list dd{font-size:11px;line-height:1.15}
-  .wr-map-counts p{display:grid;row-gap:2px}
-  .wr-map-counts span{max-width:none}
-  .wr-map{max-height:77px;margin-block:1px}
-  .wr-map-caption{margin-bottom:3px}
-  .wr-market-list div{grid-template-columns:61px minmax(0,1fr);padding-block:3px}
-  .wr-recap-foot{margin-top:5px;font-size:11px}
   .wr-lights{right:52px;transform:scale(.66)}
   .wr-wish-tree{height:138px}
   .wr-signature{margin-top:11px}
 }
 @media (max-height:540px) and (min-width:500px){
   .wr-s.wr-recap,.wr-s.wr-wishes{padding-block:70px 10px}
-  .wr-recap-head{margin-bottom:6px}
-  .wr-recap .wr-h{font-size:clamp(30px,6.4vh,50px)}
-  .wr-recap-head p{font-size:13px}
-  .wr-portfolio,.wr-reach{padding:8px}
-  .wr-revenue{margin-bottom:6px}
-  .wr-revenue h3{font-size:clamp(38px,11vh,73px)}
-  .wr-kpis b{font-size:clamp(20px,5.5vh,32px)}
-  .wr-kpis li{padding:6px;gap:4px}
-  .wr-recap .wr-joke{display:none}
-  .wr-map{max-height:clamp(65px,21vh,112px)}
-  .wr-market-list div{padding-block:3px;grid-template-columns:65px minmax(0,1fr);gap:5px}
-  .wr-map-counts p{gap:4px}
-  .wr-market-list dd,.wr-market-list dt,.wr-map-counts span,.wr-kpis span{font-size:11px}
-  .wr-recap-foot{margin-top:5px;font-size:11px}
   .wr-lights{top:-18px;transform:scale(.74);transform-origin:top right}
   .wr-wish-hero{grid-template-columns:minmax(0,2fr) minmax(0,1fr);margin-bottom:9px}
   .wr-wishes .wr-h{font-size:clamp(32px,11vh,64px)}
@@ -289,15 +214,47 @@ html.gate #gt,html.gate #bk,html.gate #ld,html.gate #n,html.gate #dm,html.gate #
 }
 @media (max-height:400px) and (min-width:500px){
   .wr-s.wr-recap{justify-content:flex-start;padding:69px 16px 5px}
-  .wr-recap-head{margin-bottom:3px}
-  .wr-recap-grid{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}
-  .wr-map-counts b{font-size:23px}
-  .wr-map{max-height:52px;margin-block:1px}
-  .wr-map-caption{margin-bottom:2px}
-  .wr-market-list div{display:block;line-height:1.02;padding-block:2px}
-  .wr-market-list dt{display:inline-flex}
-  .wr-market-list dd{display:inline;margin-left:4px}
 }
+/* Recap screen: ECORN site system (globals.css). 4px spacing, dark #0e0f10, tile #222222, stroke white 10%, paragraph white 70%, accent #00ff9c, radius 4/8, weight 400, tracking in em */
+.rc-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:20px}
+.rc .wr-h{margin:0;color:#fff;font-size:clamp(40px,3.615vw,52px);line-height:1;font-weight:400;letter-spacing:-.06em}
+.rc-head p{margin:0;color:rgb(255 255 255/.7);font-size:18px;line-height:1.4;letter-spacing:-.02em}
+.rc-grid{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:8px}
+.rc-card{box-sizing:border-box;min-width:0;padding:20px;border:1px solid rgb(255 255 255/.1);border-radius:8px;background:rgb(255 255 255/.05)}
+.rc-money{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.rc-rev{display:grid;gap:8px;justify-items:start}
+.rc-rev h3{margin:0;color:#fff;font-size:clamp(40px,4.931vw,71px);line-height:1;font-weight:400;letter-spacing:-.06em}
+.rc-rev p{margin:0;color:#fff;font-size:18px;line-height:1.4;letter-spacing:-.02em}
+.rc-joke{color:rgb(255 255 255/.7);font-size:12px;line-height:1.3;letter-spacing:-.02em}
+.rc-rev .rc-joke{font-size:14px}
+.rc-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0;padding:0;list-style:none}
+.rc-tiles li{display:flex;flex-direction:column;gap:8px;min-width:0;padding:16px 12px;border-radius:4px;background:#222}
+.rc-l,.rc-cap{font:300 12px/1.2 "ECORN Mono","JetBrains Mono",ui-monospace,monospace;letter-spacing:-.04em;text-transform:uppercase}
+.rc-l{color:#f6f6f6}
+.rc-tiles b,.rc-counts b{color:#f6f6f6;font-size:28px;line-height:1.1;font-weight:400;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rc-counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
+.rc-counts p{display:flex;align-items:baseline;gap:8px;margin:0}
+.rc-counts span{color:rgb(255 255 255/.7);font-size:14px;line-height:1.3;letter-spacing:-.02em;max-width:18ch}
+.rc-map{display:block;width:100%;height:auto;max-height:clamp(112px,26vh,250px);object-fit:contain;margin:8px 0}
+.rc-cap{display:flex;align-items:center;gap:10px;margin:0 0 8px;color:rgb(255 255 255/.7)}
+.rc-dot{flex:none;width:8px;height:8px;border-radius:50%;background:#00ff9c;box-shadow:0 0 0 4px rgb(0 255 156/.12)}
+.rc-markets{display:grid;margin:0}
+.rc-markets div{display:grid;grid-template-columns:112px minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid rgb(255 255 255/.1)}
+.rc-markets dt{color:#fff;font-size:14px;line-height:1.2;font-weight:500;letter-spacing:-.02em}
+.rc-markets dd{margin:0;color:rgb(255 255 255/.7);font-size:14px;line-height:1.3;letter-spacing:-.02em}
+.rc-foot{margin:12px 0 0;color:rgb(255 255 255/.7);font-size:14px;line-height:1.3;letter-spacing:-.02em}
+.rc-foot b{color:#fff;font-weight:500}
+@media (max-width:740px){
+  .rc-head{display:block;margin-bottom:12px}.rc-head p{margin-top:8px;font-size:16px}
+  .rc-grid{grid-template-columns:minmax(0,1fr)}
+  .rc-card{padding:12px}
+  .rc-money{gap:16px}
+  .rc-rev p{font-size:16px}
+  .rc-tiles li{padding:12px 8px}.rc-tiles b{font-size:24px}
+  .rc-markets div{grid-template-columns:76px minmax(0,1fr)}
+}
+@media (max-width:740px) and (max-height:900px){.rc-tiles .rc-joke{display:none}.rc-map{max-height:clamp(72px,16vh,140px)}.wr-s.wr-recap{padding-block:64px 8px}.rc-markets div{padding:4px 0}.rc-map{margin:4px 0}.rc-head{margin-bottom:8px}.rc-foot{margin-top:8px}.rc-rev{gap:4px}.rc-cap{margin-bottom:4px}}
+@media (max-height:760px){.rc-joke{display:none}.rc-map{max-height:clamp(72px,18vh,160px)}.rc-card{padding:12px}.rc-head{margin-bottom:12px}}
 /* Button CTA, light: same geometry and arrow behaviour as ui/Button.tsx (Figma 395:5106) */
 #wr .wr-cta{position:relative;z-index:5;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;margin-top:24px;height:46px;padding:16px 14px;overflow:hidden;border:0;border-radius:4px;background:#fff;color:#000;font-size:14px;font-weight:500;line-height:1;letter-spacing:-.04em;white-space:nowrap;cursor:pointer;pointer-events:auto;transition:background-color .2s}
 #wr .wr-cta.wait{opacity:.7;cursor:progress}
@@ -352,40 +309,40 @@ window.ecornReady=function(){var n=0;(function f(){if(++n<3)return requestAnimat
     <span style="--x:73%;--hang:53px;--glow:#93fbb1;--bulb:#39a664"></span>
     <span style="--x:87%;--hang:76px;--glow:#ff7992;--bulb:#c42f60"></span>
   </div>
-  <div class="in">
-    <div class="wr-recap-head">
+  <div class="in rc">
+    <div class="rc-head">
       <h2 class="wr-h">2026, mapped</h2>
       <p>The launch button got a passport.</p>
     </div>
-    <div class="wr-recap-grid">
-      <div class="wr-portfolio">
-        <div class="wr-revenue">
+    <div class="rc-grid">
+      <div class="rc-card rc-money">
+        <div class="rc-rev">
           <h3>$200M+</h3>
           <p>Total revenue across our DTC clients</p>
-          <p class="wr-joke">The year’s most satisfying cha-ching.</p>
+          <p class="rc-joke">The year’s most satisfying cha-ching.</p>
         </div>
-        <ul class="wr-kpis" role="list">
-          <li><b>54,201</b><span>SKUs across client stores</span><span class="wr-joke">Available in “one more variant.”</span></li>
-          <li><b>3M+</b><span>Orders across client stores</span><span class="wr-joke">That’s a lot of order confirmations.</span></li>
-          <li><b>+16%</b><span>Portfolio conversion rate growth</span><span class="wr-joke">“Just browsing” had a plot twist.</span></li>
+        <ul class="rc-tiles" role="list">
+          <li><span class="rc-l">SKUs across client stores</span><b>54,201</b><span class="rc-joke">Available in “one more variant.”</span></li>
+          <li><span class="rc-l">Orders across client stores</span><b>3M+</b><span class="rc-joke">That’s a lot of order confirmations.</span></li>
+          <li><span class="rc-l">Portfolio conversion rate growth</span><b>+16%</b><span class="rc-joke">“Just browsing” had a plot twist.</span></li>
         </ul>
       </div>
-      <div class="wr-reach">
-        <div class="wr-map-counts">
+      <div class="rc-card rc-reach">
+        <div class="rc-counts">
           <p><b>30+</b><span>Projects launched in 2026</span></p>
           <p><b>22</b><span>Markets served to date</span></p>
         </div>
         <!-- Cartography from Natural Earth, with selected ECORN markets highlighted. -->
-        <img class="wr-map" src="wrapped-map.webp" width="1410" height="661" alt="World map highlighting the selected markets listed below.">
-        <p class="wr-map-caption">Selected markets</p>
-        <dl class="wr-market-list">
-          <div style="--market:#dffc6b"><dt>Americas</dt><dd>United States, Brazil</dd></div>
-          <div style="--market:#ffadd8"><dt>Europe</dt><dd>United Kingdom, Germany, Spain, Finland, Latvia, Lithuania, Estonia, Bulgaria</dd></div>
-          <div style="--market:#ffd08d"><dt>Gulf</dt><dd>United Arab Emirates, Saudi Arabia, Oman, Kuwait</dd></div>
+        <img class="rc-map" src="wrapped-map.webp" width="1410" height="661" alt="World map highlighting the selected markets listed below.">
+        <p class="rc-cap"><i class="rc-dot" aria-hidden="true"></i>Selected markets</p>
+        <dl class="rc-markets">
+          <div><dt>Americas</dt><dd>United States, Brazil</dd></div>
+          <div><dt>Europe</dt><dd>United Kingdom, Germany, Spain, Finland, Latvia, Lithuania, Estonia, Bulgaria</dd></div>
+          <div><dt>Gulf</dt><dd>United Arab Emirates, Saudi Arabia, Oman, Kuwait</dd></div>
         </dl>
       </div>
     </div>
-    <p class="wr-recap-foot"><b>3,737 successful ShopClaw runs</b> across 85 days on one live store.</p>
+    <p class="rc-foot"><b>3,737 successful ShopClaw runs</b> across 85 days on one live store.</p>
   </div>
 </section>
 <section class="wr-s wr-wishes" data-fg="#281440" data-duration="10500ms">
