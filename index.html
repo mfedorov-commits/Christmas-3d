@@ -168,24 +168,20 @@ html.gate #gt,html.gate #bk,html.gate #ld,html.gate #n,html.gate #dm,html.gate #
 .wr-recap .in,.wr-wishes .in{width:100%;max-width:1280px}.wr-recap::before{display:none}
 
 
-.wr-wishes{background:radial-gradient(ellipse at 76% 32%,#fff0d3,transparent 48%),linear-gradient(125deg,#fff1dd,#f5c2d3)}
-.wr-wishes::before{opacity:.83}
-#wr:has(.wr-wishes.on) .wr-skip{background:#fff2e4}
-#wr:has(.wr-wishes.on) .wr-skip:hover{background:#fff9f2}
-.wr-wish-hero{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);align-items:center;gap:16px;margin-bottom:clamp(14px,2.8vh,32px)}
-.wr-wishes .wr-h{margin:0;font-size:clamp(40px,7vw,107px);font-weight:600;line-height:.98;letter-spacing:-.075em;text-wrap:pretty}
-.wr-wishes .wr-h span{display:block;margin-top:.18em;color:#a12754;font-size:.81em;line-height:1.04}
-.wr-office-art{
-  margin:0;
-  background:radial-gradient(ellipse at 49% 62%,#ffe4a3 0%,rgb(255 249 224/.65) 35%,transparent 71%);
-}
-.wr-wish-tree{display:block;width:100%;height:clamp(232px,41vh,392px);object-fit:contain;object-position:center bottom;filter:drop-shadow(0 9px 16px rgb(115 43 51/.22))}
-.wr-wish-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vw,18px);margin:0;padding:0;list-style:none}
-.wr-wish-list li{padding:clamp(14px,2vw,28px);border:1px solid #a47780;border-radius:16px;background:#fff1cc;font-size:clamp(17px,2.15vw,31px);line-height:1.14;letter-spacing:-.035em;font-weight:500}
-.wr-wish-list li:nth-child(2){background:#f9d5de}
-.wr-wish-list li:nth-child(3){background:#eee3fc}
-.wr-signature{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:clamp(12px,2vh,22px) 0 0;color:#652342;font-size:clamp(15px,1.45vw,22px);font-weight:600;letter-spacing:-.025em;line-height:1.2}
-.wr-signature::before{content:"";width:clamp(18px,3vw,40px);height:1px;background:#aa6b65}
+/* Wishes screen: ECORN site system. grey-50 #f6f6f6 background, white cards, ink #0b0b0b, paragraph-on-light black 70%, weight 400, 4px spacing */
+.wr-wishes{background:#f6f6f6}
+.wr-wishes::before{display:none}
+#wr:has(.wr-wishes.on) .wr-skip{background:#fff}
+#wr:has(.wr-wishes.on) .wr-skip:hover{background:#ebebeb}
+.wr-wish-hero{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);align-items:center;gap:16px;margin-bottom:24px}
+.wr-wishes .wr-h{margin:0;color:#0b0b0b;font-size:clamp(40px,4.931vw,71px);font-weight:400;line-height:1;letter-spacing:-.06em;text-wrap:pretty}
+.wr-wishes .wr-h span{display:block;margin-top:.1em;color:rgb(0 0 0/.7);font-size:1em;line-height:1}
+.wr-office-art{margin:0}
+.wr-wish-tree{display:block;width:100%;height:clamp(232px,41vh,392px);object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 16px rgb(0 0 0/.12))}
+.wr-wish-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.wr-wish-list li{padding:20px;border-radius:8px;background:#fff;color:#0b0b0b;font-size:clamp(18px,1.944vw,28px);line-height:1.2;letter-spacing:-.02em;font-weight:400}
+.wr-signature{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:20px 0 0;color:rgb(0 0 0/.7);font-size:18px;font-weight:400;letter-spacing:-.02em;line-height:1.4}
+.wr-signature::before{content:"";width:32px;height:1px;background:rgb(0 0 0/.7)}
 @media (max-width:740px) and (min-height:481px),(max-width:499px){
   .wr-s.wr-recap,.wr-s.wr-wishes{padding-block:76px 15px}
   .wr-recap .in,.wr-wishes .in{max-width:500px}
@@ -345,7 +341,7 @@ window.ecornReady=function(){var n=0;(function f(){if(++n<3)return requestAnimat
     <p class="rc-foot"><b>3,737 successful ShopClaw runs</b> across 85 days on one live store.</p>
   </div>
 </section>
-<section class="wr-s wr-wishes" data-fg="#281440" data-duration="10500ms">
+<section class="wr-s wr-wishes" data-fg="#0b0b0b" data-duration="10500ms">
   <div class="in">
     <div class="wr-wish-hero">
       <h2 class="wr-h">Merry Christmas <span>and Happy New Year</span></h2>
